@@ -79,6 +79,14 @@ I placed the order date (as a `date` type) and the customer's zip code **directl
 
 ---
 
+## Data Ingestion Automation (Validated)
+
+As automation of the data ingestion (Extract) layer, I validated external data retrieval using **Dataflow Gen2**. Using the Web API connector, I retrieved the raw URL of a CSV hosted on GitHub and saved it to the Lakehouse as a Delta table. During ingestion, the zip code was explicitly typed as text, and leading-zero preservation was confirmed. The Dataflow was incorporated as the first step of the pipeline, forming an end-to-end `ingest → Silver transform → Gold transform` orchestration.
+
+Since this dataset is static historical data, I judged that migrating all CSVs to a production Gen2-based flow offered little practical benefit, and limited the work to validation with one representative table. For data updated on a daily basis, Gen2 would be incorporated as the production ingestion layer.
+
+---
+
 ## Analytics Dashboard
 
 A sales dashboard built in Power BI (Direct Lake), viewing revenue across time, product, and geography.
