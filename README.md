@@ -1,5 +1,7 @@
 # Olist Data Platform — Brazilian E-Commerce Sales Analytics
 
+**What this demonstrates:** designing and building a data warehouse from *raw* data on Microsoft Fabric — end to end — with a focus on correct dimensional modeling and data-quality validation. 👉 See **[Key Design Decisions](#key-design-decisions)** for the reasoning behind each modeling choice.
+
 An end-to-end data analytics platform built on Microsoft Fabric, implementing a **Fact Constellation (Galaxy Schema)** from Brazilian e-commerce data (Olist) using a Medallion architecture (Bronze / Silver / Gold).
 
 > The focus of this project is not the analysis itself, but **designing and implementing my own data model (a Fact Constellation) from scratch**. While my previous three portfolio projects (OECD / World Bank / European Tourism) built facts and dimensions on top of data already structured by country-year, this project **reads the structure of raw data and models multiple facts of differing granularity from the ground up**.
