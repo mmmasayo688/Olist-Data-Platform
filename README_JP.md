@@ -1,6 +1,6 @@
 # Olist Data Platform — ブラジルEC 売上分析基盤
 
-**このプロジェクトで示すこと:** Microsoft Fabric 上で、生データからデータウェアハウスを自分で設計・構築(エンドツーエンド)。正しいディメンショナルモデリングとデータ品質の担保を重視しています。👉 各設計判断の理由は **[Key Design Decisions](#key-design-decisions)** を参照。
+**読みどころ:** 設計時の判断は [Key Design Decisions](#key-design-decisions)、品質担保の工夫は [Technical Learnings](#technical-learnings) を参照。
 
 Microsoft Fabric を用いて、ブラジルのEコマースデータ（Olist）から **Fact Constellation（ギャラクシースキーマ）** を設計・実装し、Medallion アーキテクチャ（Bronze / Silver / Gold）で構築したエンドツーエンドのデータ分析基盤です。
 
